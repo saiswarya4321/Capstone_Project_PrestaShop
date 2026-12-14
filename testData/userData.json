@@ -1,0 +1,13 @@
+{
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "testuser12345@example.com",
+    "birthDate":"05/31/1970",
+    "password": "test111@12345",
+   "address": "123 Main Street",
+    "postcode": "75001",
+    "city": "Paris",
+    "country": "France",
+    "state": "Ile-de-France",
+    "phone": "1234567890"
+}
