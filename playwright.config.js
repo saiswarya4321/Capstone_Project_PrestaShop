@@ -32,7 +32,7 @@ export default defineConfig({
         resultsDir: 'allure-results'
     }]
 ],
-  /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
+  
   timeout: 90000,
 
     expect: {
@@ -56,7 +56,7 @@ use: {
      
 },
 
-  /* Configure projects for major browsers */
+ 
   projects: [
     {
       name: 'chromium',
