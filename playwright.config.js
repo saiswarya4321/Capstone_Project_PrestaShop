@@ -42,8 +42,8 @@ export default defineConfig({
 use: {
     baseURL: process.env.BASE_URL,
     // browserName: 'chromium',
-    // headless: false,
-     headless: !!process.env.CI,
+     headless: true,
+    //  headless: !!process.env.CI,
 
     launchOptions: {
         slowMo: 1500
