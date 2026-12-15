@@ -78,17 +78,17 @@ test.describe('Prestashop End to End Testing', () => {
             await subscribeObj.subscribeClick()
         })
 
-       await test.step("Verify Quick View", async () => {
-   
+        await test.step("Verify Quick View", async () => {
 
-    await quickViewObj.openQuickView();
 
-    console.log("Step 2 completed");
+            await quickViewObj.openQuickView();
 
-    await quickViewObj.closeQuickView();
+            console.log("Step 2 completed");
 
-    console.log("Step 3 completed");
-});
+            await quickViewObj.closeQuickView();
+
+            console.log("Step 3 completed");
+        });
     });
     test.afterEach(async ({ page }, testInfo) => {
         await captureFailureScreenshot(page, testInfo);

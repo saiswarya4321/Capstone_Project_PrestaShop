@@ -1,0 +1,228 @@
+Generated Customer Data: {
+  firstName: 'Bryana',
+  lastName: 'Skiles',
+  email: 'test-088c0b94-baff-452b-a5c9-2e235e3d4196@example.com',
+  birthDate: '11/09/1985',
+  password: 'YPrL15ybMWAa1!',
+  company: 'McClure and Sons',
+  address: '631 Streich Ford',
+  address2: 'Apt. 918',
+  postcode: '75001',
+  city: 'Paris',
+  country: 'France',
+  phone: '1644270278',
+  vatNumber: 'FR36740084183'
+}
+Product search successful: Hummingbird printed t-shirt
+Product selected successfully
+Product Hummingbird printed t-shirt
+Product Price Price:
+€22.94
+3
+White colour selected successfully
+cart button clicked
+Checkout button clicked
+Product: Hummingbird printed t-shirt
+Cart quantity: 2
+Product verified successfully
+Cart checkout clicked
+heading: Personal Information
+section 1 completed
+Address Heading: Addresses
+Selected Country: France
+State dropdown is not available for this country
+Address section completed
+Total Amount: €45.89
+Shipping section completed
+Payment heading Payment
+Current URL: https://demo.prestashop.com/#/en/front
+Current Page Content: Skip to main content
+Contact us
+Bosanski
+Català
+Dansk
+Deutsch
+Eesti keel
+English
+Español
+Español MX
+Français
+Français CA
+Galego
+Hrvatski
+Indonesia
+Italiano
+Latvija
+Magyar
+Nederlands
+Norsk
+Polski
+Português
+Português
+Română
+Shqip
+Slovenčina
+Srpski
+Suomi
+Svenska
+Türkçe
+lietuvių kalba
+slovenski jezik
+tiếng Việt
+Čeština
+ελληνικά
+Русский
+Українська
+български език
+македонски јазик
+עברית
+پارسی
+हिन्दी
+বাংলা
+‫العربية
+日本語
+简体字
+繁體中文
+한국어
+
+Bryana Skiles
+
+Cart
+0
+Clothes
+Accessories
+Art
+
+Search
+Home
+ Order confirmation
+Your order is confirmed
+
+An email has been sent to the test-088c0b94-baff-452b-a5c9-2e235e3d4196@example.com address.
+
+Payment information
+
+Pay by Cash on Delivery
+
+Your order on PrestaShop is complete.
+You have chosen the cash on delivery method.
+Your order will be sent very soon.
+
+For any questions or for further information, please contact our customer support.
+Order details
+Order reference: XUOLVLCUE
+Payment method: Cash on delivery (COD)
+Shipping method: Click and collect - Pick up in-store
+
+x2
+
+Hummingbird printed t-shirt (Size: L - Color: White)
+
+Size: L
+Color: White
+
+Reference: demo_1
+
+€22.94
+€45.89
+Subtotal
+€45.89
+Shipping and handling
+Free
+Total (tax incl.)
+€45.89
+Featured products
+-20%
+
+Quick view
+Hummingbird printed t-shirt
+€22.94
+€28.68
+
+
+
+-20%
+
+Quick view
+Hummingbird printed sweater
+€34.46
+€43.08
+
+
+
+
+Quick view
+The best is yet to come' Framed poster
+€34.80
+
+
+
+
+Quick view
+The adventure begins Framed poster
+€34.80
+
+
+
+All featured products
+
+
+Get our latest news and special sales
+
+Your email address
+
+You may unsubscribe at any moment. For that purpose, please find our contact info in the legal notice.
+
+Products
+
+Prices drop
+Our special products
+New products
+Our new products
+Best sellers
+Our best sales
+
+Our company
+
+Delivery
+Our terms and conditions of delivery
+Legal Notice
+Legal notice
+Terms and conditions of use
+Our terms and conditions of use
+About us
+Learn more about us
+Secure payment
+Our secure payment method
+Contact us
+Use our form to contact us
+Sitemap
+Lost ? Find what your are looking for
+Stores
+
+Your account
+
+Information
+Addresses
+Orders
+Credit slips
+Sign out
+
+Store information
+
+PrestaShop
+France
+
+demo@prestashop.com
+© 2026 - Ecommerce software by PrestaShop™
+Back to top
+Payment section completed
+Order confirmed Your order is confirmed
+Email Confirmation: An email has been sent to the test-088c0b94-baff-452b-a5c9-2e235e3d4196@example.com address.
+Newsletter message: You have successfully subscribed to this newsletter.
+First product Quick View opened successfully
+Step 2 completed
+Closing Quick View...
+Close button clicked
+Quick View closed successfully
+Step 3 completed

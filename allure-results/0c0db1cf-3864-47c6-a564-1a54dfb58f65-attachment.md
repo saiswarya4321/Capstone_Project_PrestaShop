@@ -1,0 +1,400 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: PrestaShop.spec.js >> Prestashop End to End Testing >> Search product
+- Location: tests\PrestaShop.spec.js:21:5
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.prestashop.com/en/
+      - img "PrestaShop logo" [ref=e6]
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - generic [ref=e9] [cursor=pointer]: computer
+      - listitem [ref=e11]:
+        - generic [ref=e12] [cursor=pointer]: tablet
+      - listitem [ref=e14]:
+        - generic [ref=e15] [cursor=pointer]: smartphone
+      - listitem [ref=e17]:
+        - generic [ref=e18] [cursor=pointer]: phone_iphone
+    - generic [ref=e20]:
+      - link "Start now arrow_right" [ref=e21] [cursor=pointer]:
+        - /url: https://www.prestashop.com/en/download
+        - text: Start now
+        - generic [ref=e22]: arrow_right
+      - link "Explore back office arrow_right" [ref=e23] [cursor=pointer]:
+        - /url: "#/en/back"
+        - generic [ref=e24]: Explore back office
+        - generic [ref=e25]: arrow_right
+  - generic [ref=e26] [cursor=pointer]:
+    - generic [ref=e27]: expand_less
+    - generic [ref=e28]: Hide
+  - iframe [active] [ref=e31]:
+    - generic [active] [ref=f1e1]:
+      - link "Skip to main content" [ref=f1e2] [cursor=pointer]:
+        - /url: "#main-content"
+      - banner [ref=f1e3]:
+        - generic [ref=f1e6]:
+          - link "Contact us" [ref=f1e10] [cursor=pointer]:
+            - /url: https://madly-rice.demo.prestashop.com/contact-us
+          - generic [ref=f1e11]:
+            - combobox "Change language" [ref=f1e14] [cursor=pointer]:
+              - option "Bosanski"
+              - option "Català"
+              - option "Dansk"
+              - option "Deutsch"
+              - option "Eesti keel"
+              - option "English" [selected]
+              - option "Español"
+              - option "Español MX"
+              - option "Français"
+              - option "Français CA"
+              - option "Galego"
+              - option "Hrvatski"
+              - option "Indonesia"
+              - option "Italiano"
+              - option "Latvija"
+              - option "Magyar"
+              - option "Nederlands"
+              - option "Norsk"
+              - option "Polski"
+              - option "Português"
+              - option "Português"
+              - option "Română"
+              - option "Shqip"
+              - option "Slovenčina"
+              - option "Srpski"
+              - option "Suomi"
+              - option "Svenska"
+              - option "Türkçe"
+              - option "lietuvių kalba"
+              - option "slovenski jezik"
+              - option "tiếng Việt"
+              - option "Čeština"
+              - option "ελληνικά"
+              - option "Русский"
+              - option "Українська"
+              - option "български език"
+              - option "македонски јазик"
+              - option "עברית"
+              - option "پارسی"
+              - option "हिन्दी"
+              - option "বাংলা"
+              - option "‫العربية"
+              - option "日本語"
+              - option "简体字"
+              - option "繁體中文"
+              - option "한국어"
+            - button "View my account (Bud Kulas)" [ref=f1e18]:
+              - generic [aria-hidden] [ref=f1e19]: 
+              - generic [ref=f1e20]: Bud Kulas
+              - text: 
+            - generic [ref=f1e24]:
+              - generic [aria-hidden] [ref=f1e25]: 
+              - generic [ref=f1e26]: Cart
+              - generic [ref=f1e27]: "0"
+        - generic [ref=f1e30]:
+          - link [ref=f1e32] [cursor=pointer]:
+            - /url: https://madly-rice.demo.prestashop.com/
+            - img "PrestaShop" [ref=f1e33]
+          - navigation "Main navigation" [ref=f1e35]:
+            - list [ref=f1e36]:
+              - listitem [ref=f1e37]:
+                - generic [ref=f1e38]:
+                  - link "Clothes" [ref=f1e39] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/3-clothes
+                  - button "Open Clothes submenu" [ref=f1e40] [cursor=pointer]: 
+              - listitem [ref=f1e41]:
+                - generic [ref=f1e42]:
+                  - link "Accessories" [ref=f1e43] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/6-accessories
+                  - button "Open Accessories submenu" [ref=f1e44] [cursor=pointer]: 
+              - listitem [ref=f1e45]:
+                - link "Art" [ref=f1e47] [cursor=pointer]:
+                  - /url: https://madly-rice.demo.prestashop.com/9-art
+          - search [ref=f1e50]:
+            - generic [aria-hidden] [ref=f1e51] [cursor=pointer]: 
+            - generic [ref=f1e52]: Search
+            - combobox "Search" [ref=f1e53]
+      - main [ref=f1e54]:
+        - navigation "breadcrumb" [ref=f1e55]:
+          - list [ref=f1e57]:
+            - listitem [ref=f1e58]:
+              - link "Home" [ref=f1e59] [cursor=pointer]:
+                - /url: https://madly-rice.demo.prestashop.com/
+            - listitem [ref=f1e60]: / Order confirmation
+        - generic [ref=f1e62]:
+          - alert [ref=f1e63]:
+            - heading "Your order is confirmed" [level=1] [ref=f1e64]
+            - paragraph [ref=f1e65]: An email has been sent to the test-692f5a18-b768-414c-ab95-e73b12216f52@example.com address.
+          - generic [ref=f1e66]:
+            - generic [ref=f1e67]:
+              - heading "Payment information" [level=2] [ref=f1e68]
+              - paragraph [ref=f1e69]: Pay by Cash on Delivery
+              - paragraph [ref=f1e70]: Your order on PrestaShop is complete. You have chosen the cash on delivery method. Your order will be sent very soon.
+            - generic [ref=f1e71]:
+              - text: For any questions or for further information, please contact our
+              - link "customer support" [ref=f1e72] [cursor=pointer]:
+                - /url: https://madly-rice.demo.prestashop.com/contact-us
+              - text: .
+          - generic [ref=f1e74]:
+            - heading "Order details" [level=2] [ref=f1e75]
+            - list [ref=f1e76]:
+              - listitem [ref=f1e77]: "Order reference: CZDZFWYAU"
+              - listitem [ref=f1e78]: "Payment method: Cash on delivery (COD)"
+              - listitem [ref=f1e79]: "Shipping method: Click and collect - Pick up in-store"
+            - separator [ref=f1e80]
+            - generic [ref=f1e81]:
+              - generic [ref=f1e83]:
+                - generic [ref=f1e84]:
+                  - img "Hummingbird printed t-shirt" [ref=f1e86]
+                  - paragraph [ref=f1e87]: x2
+                - generic [ref=f1e88]:
+                  - generic [ref=f1e89]:
+                    - paragraph [ref=f1e90]: "Hummingbird printed t-shirt (Size: L - Color: White)"
+                    - generic [ref=f1e91]:
+                      - generic [ref=f1e92]: "Size: L"
+                      - generic [ref=f1e93]: "Color: White"
+                    - paragraph [ref=f1e94]: "Reference: demo_1"
+                    - generic [ref=f1e95]: €22.94
+                  - generic [ref=f1e96]: €45.89
+              - separator [ref=f1e98]
+              - generic [ref=f1e99]:
+                - generic [ref=f1e100]:
+                  - generic [ref=f1e101]: Subtotal
+                  - generic [ref=f1e102]: €45.89
+                - generic [ref=f1e103]:
+                  - generic [ref=f1e104]: Shipping and handling
+                  - generic [ref=f1e105]: Free
+              - separator [ref=f1e106]
+              - generic [ref=f1e108]:
+                - generic [ref=f1e109]: Total (tax incl.)
+                - generic [ref=f1e110]: €45.89
+          - generic [ref=f1e112]:
+            - heading "Featured products" [level=2] [ref=f1e113]
+            - generic [ref=f1e115]:
+              - article [ref=f1e116]:
+                - generic [ref=f1e117]:
+                  - generic [ref=f1e118]:
+                    - list:
+                      - listitem: "-20%"
+                    - link [ref=f1e120] [cursor=pointer]:
+                      - /url: https://madly-rice.demo.prestashop.com/1-1-hummingbird-printed-t-shirt.html#/1-size-s/8-color-white
+                      - img "Hummingbird printed t-shirt" [ref=f1e122]
+                    - button "Quick view Hummingbird printed t-shirt" [ref=f1e123] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e124]: 
+                      - text: Quick view
+                  - generic [ref=f1e125]:
+                    - generic [ref=f1e126]:
+                      - link "View product Hummingbird printed t-shirt" [ref=f1e127] [cursor=pointer]:
+                        - /url: https://madly-rice.demo.prestashop.com/1-1-hummingbird-printed-t-shirt.html#/1-size-s/8-color-white
+                        - text: Hummingbird printed t-shirt
+                      - generic [ref=f1e128]:
+                        - link "White - Hummingbird printed t-shirt" [ref=f1e129] [cursor=pointer]:
+                          - /url: https://madly-rice.demo.prestashop.com/1-1-hummingbird-printed-t-shirt.html#/1-size-s/8-color-white
+                        - link "Black - Hummingbird printed t-shirt" [ref=f1e130] [cursor=pointer]:
+                          - /url: https://madly-rice.demo.prestashop.com/1-2-hummingbird-printed-t-shirt.html#/1-size-s/11-color-black
+                      - generic [ref=f1e131]:
+                        - generic "Price" [ref=f1e132]: €22.94
+                        - generic [ref=f1e133]: €28.68
+                    - generic [ref=f1e135]:
+                      - generic [ref=f1e137]:
+                        - button "Decrease quantity of Hummingbird printed t-shirt" [ref=f1e138] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                        - textbox "Change quantity of Hummingbird printed t-shirt" [ref=f1e139]: "1"
+                        - button "Increase quantity of Hummingbird printed t-shirt" [ref=f1e140] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                      - button "Add to cart Hummingbird printed t-shirt" [ref=f1e141] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f1e142]: 
+              - article [ref=f1e143]:
+                - generic [ref=f1e144]:
+                  - generic [ref=f1e145]:
+                    - list:
+                      - listitem: "-20%"
+                    - link [ref=f1e147] [cursor=pointer]:
+                      - /url: https://madly-rice.demo.prestashop.com/2-9-brown-bear-printed-sweater.html#/1-size-s
+                      - img "Brown bear printed sweater" [ref=f1e149]
+                    - button "Quick view Hummingbird printed sweater" [ref=f1e150] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e151]: 
+                      - text: Quick view
+                  - generic [ref=f1e152]:
+                    - generic [ref=f1e153]:
+                      - link "View product Hummingbird printed sweater" [ref=f1e154] [cursor=pointer]:
+                        - /url: https://madly-rice.demo.prestashop.com/2-9-brown-bear-printed-sweater.html#/1-size-s
+                        - text: Hummingbird printed sweater
+                      - generic [ref=f1e155]:
+                        - generic "Price" [ref=f1e156]: €34.46
+                        - generic [ref=f1e157]: €43.08
+                    - generic [ref=f1e159]:
+                      - generic [ref=f1e161]:
+                        - button "Decrease quantity of Hummingbird printed sweater" [ref=f1e162] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                        - textbox "Change quantity of Hummingbird printed sweater" [ref=f1e163]: "1"
+                        - button "Increase quantity of Hummingbird printed sweater" [ref=f1e164] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                      - button "Add to cart Hummingbird printed sweater" [ref=f1e165] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f1e166]: 
+              - article [ref=f1e167]:
+                - generic [ref=f1e168]:
+                  - generic [ref=f1e169]:
+                    - link [ref=f1e171] [cursor=pointer]:
+                      - /url: https://madly-rice.demo.prestashop.com/3-13-the-best-is-yet-to-come-framed-poster.html#/19-dimension-40x60cm
+                      - img "The best is yet to come' Framed poster" [ref=f1e173]
+                    - button "Quick view The best is yet to come' Framed poster" [ref=f1e174] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e175]: 
+                      - text: Quick view
+                  - generic [ref=f1e176]:
+                    - generic [ref=f1e177]:
+                      - link "View product The best is yet to come' Framed poster" [ref=f1e178] [cursor=pointer]:
+                        - /url: https://madly-rice.demo.prestashop.com/3-13-the-best-is-yet-to-come-framed-poster.html#/19-dimension-40x60cm
+                        - text: The best is yet to come' Framed poster
+                      - generic "Price" [ref=f1e180]: €34.80
+                    - generic [ref=f1e182]:
+                      - generic [ref=f1e184]:
+                        - button "Decrease quantity of The best is yet to come' Framed poster" [ref=f1e185] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                        - textbox "Change quantity of The best is yet to come' Framed poster" [ref=f1e186]: "1"
+                        - button "Increase quantity of The best is yet to come' Framed poster" [ref=f1e187] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                      - button "Add to cart The best is yet to come' Framed poster" [ref=f1e188] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f1e189]: 
+              - article [ref=f1e190]:
+                - generic [ref=f1e191]:
+                  - generic [ref=f1e192]:
+                    - link [ref=f1e194] [cursor=pointer]:
+                      - /url: https://madly-rice.demo.prestashop.com/4-16-the-adventure-begins-framed-poster.html#/19-dimension-40x60cm
+                      - img "The adventure begins Framed poster" [ref=f1e196]
+                    - button "Quick view The adventure begins Framed poster" [ref=f1e197] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e198]: 
+                      - text: Quick view
+                  - generic [ref=f1e199]:
+                    - generic [ref=f1e200]:
+                      - link "View product The adventure begins Framed poster" [ref=f1e201] [cursor=pointer]:
+                        - /url: https://madly-rice.demo.prestashop.com/4-16-the-adventure-begins-framed-poster.html#/19-dimension-40x60cm
+                        - text: The adventure begins Framed poster
+                      - generic "Price" [ref=f1e203]: €34.80
+                    - generic [ref=f1e205]:
+                      - generic [ref=f1e207]:
+                        - button "Decrease quantity of The adventure begins Framed poster" [ref=f1e208] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                        - textbox "Change quantity of The adventure begins Framed poster" [ref=f1e209]: "1"
+                        - button "Increase quantity of The adventure begins Framed poster" [ref=f1e210] [cursor=pointer]:
+                          - generic [aria-hidden]: 
+                      - button "Add to cart The adventure begins Framed poster" [ref=f1e211] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f1e212]: 
+            - link "All featured products" [ref=f1e214] [cursor=pointer]:
+              - /url: https://madly-rice.demo.prestashop.com/2-home
+              - text: All featured products
+              - generic [aria-hidden] [ref=f1e215]: 
+      - contentinfo [ref=f1e216]:
+        - generic [ref=f1e220]:
+          - paragraph [ref=f1e221]: Get our latest news and special sales
+          - generic [ref=f1e222]:
+            - alert [ref=f1e223]:
+              - text: You have successfully subscribed to this newsletter.
+              - button "Close" [ref=f1e224] [cursor=pointer]
+            - generic [ref=f1e225]:
+              - generic [ref=f1e226]: Your email address
+              - textbox "Your email address" [ref=f1e227]: test-c7764d89-bd2f-46fb-879d-1c3aff222a14@example.com
+              - button "Subscribe to our newsletter" [ref=f1e228] [cursor=pointer]: Subscribe
+            - paragraph [ref=f1e229]: You may unsubscribe at any moment. For that purpose, please find our contact info in the legal notice.
+        - generic [ref=f1e231]:
+          - generic [ref=f1e232]:
+            - navigation "Products" [ref=f1e233]:
+              - paragraph [ref=f1e234]: Products
+              - list [ref=f1e236]:
+                - listitem [ref=f1e237]:
+                  - link "Prices drop" [ref=f1e238] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/prices-drop
+                  - generic [ref=f1e239]: Our special products
+                - listitem [ref=f1e240]:
+                  - link "New products" [ref=f1e241] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/new-products
+                  - generic [ref=f1e242]: Our new products
+                - listitem [ref=f1e243]:
+                  - link "Best sellers" [ref=f1e244] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/best-sellers
+                  - generic [ref=f1e245]: Our best sales
+            - navigation "Our company" [ref=f1e246]:
+              - paragraph [ref=f1e247]: Our company
+              - list [ref=f1e249]:
+                - listitem [ref=f1e250]:
+                  - link "Delivery" [ref=f1e251] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/content/1-delivery
+                  - generic [ref=f1e252]: Our terms and conditions of delivery
+                - listitem [ref=f1e253]:
+                  - link "Legal Notice" [ref=f1e254] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/content/2-legal-notice
+                  - generic [ref=f1e255]: Legal notice
+                - listitem [ref=f1e256]:
+                  - link "Terms and conditions of use" [ref=f1e257] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/content/3-terms-and-conditions-of-use
+                  - generic [ref=f1e258]: Our terms and conditions of use
+                - listitem [ref=f1e259]:
+                  - link "About us" [ref=f1e260] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/content/4-about-us
+                  - generic [ref=f1e261]: Learn more about us
+                - listitem [ref=f1e262]:
+                  - link "Secure payment" [ref=f1e263] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/content/5-secure-payment
+                  - generic [ref=f1e264]: Our secure payment method
+                - listitem [ref=f1e265]:
+                  - link "Contact us" [ref=f1e266] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/contact-us
+                  - generic [ref=f1e267]: Use our form to contact us
+                - listitem [ref=f1e268]:
+                  - link "Sitemap" [ref=f1e269] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/sitemap
+                  - generic [ref=f1e270]: Lost ? Find what your are looking for
+                - listitem [ref=f1e271]:
+                  - link "Stores" [ref=f1e272] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/stores
+            - navigation "Your account" [ref=f1e273]:
+              - paragraph [ref=f1e274]:
+                - link "Your account" [ref=f1e275] [cursor=pointer]:
+                  - /url: https://madly-rice.demo.prestashop.com/my-account
+              - list [ref=f1e277]:
+                - listitem [ref=f1e278]:
+                  - link "Information" [ref=f1e279] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/identity
+                - listitem [ref=f1e280]:
+                  - link "Addresses" [ref=f1e281] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/addresses
+                - listitem [ref=f1e282]:
+                  - link "Orders" [ref=f1e283] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/order-history
+                - listitem [ref=f1e284]:
+                  - link "Credit slips" [ref=f1e285] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/credit-slip
+                - listitem [ref=f1e286]:
+                  - link "Sign out" [ref=f1e287] [cursor=pointer]:
+                    - /url: https://madly-rice.demo.prestashop.com/?mylogout=
+            - region "Store information" [ref=f1e288]:
+              - paragraph [ref=f1e289]: Store information
+              - generic [ref=f1e290]:
+                - generic [ref=f1e291]: PrestaShopFrance
+                - generic [ref=f1e292]:
+                  - generic [aria-hidden] [ref=f1e293]: 
+                  - 'link "Send us an email to: demo@prestashop.com" [ref=f1e294] [cursor=pointer]':
+                    - /url: mailto:demo@prestashop.com
+                    - text: demo@prestashop.com
+          - link "© 2026 - Ecommerce software by PrestaShop™" [ref=f1e296] [cursor=pointer]:
+            - /url: https://www.prestashop-project.org/
+      - link "Back to top" [ref=f1e297] [cursor=pointer]:
+        - /url: "#back-to-top"
+```
